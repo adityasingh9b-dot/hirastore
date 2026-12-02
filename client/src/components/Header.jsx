@@ -137,19 +137,7 @@ const Header = () => {
                         )}
 
                         <div className='flex items-center gap-3'>
-                             {/* --- MOBILE ONLY BUTTON --- */}
-                             <a 
-                                href="https://bhakhtawarmal.vercel.app" 
-                                target="_blank" 
-                                rel="noopener noreferrer"
-                                className='lg:hidden bg-black text-white text-[10px] font-bold px-3 py-1.5 rounded shadow-sm'
-                            >
-                                N.B.S
-                            </a>
-
-                            <button className='text-neutral-600 lg:hidden' onClick={handleMobileUser}>
-                                <FaRegCircleUser size={26} />
-                            </button>
+                             
 
                             <div className='hidden lg:flex items-center gap-10'>
                                 {

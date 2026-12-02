@@ -13,17 +13,8 @@ const Footer = () => {
 
             {/* Main Actions Container */}
             <div className='flex flex-wrap items-center justify-center gap-2 order-1 md:order-2'>
-                
-                {/* INSTALL APP BUTTON */}
-                <a 
-                    href='https://drive.google.com/file/d/1i-RDOvNup5Lus0Mbt8YE5Srem5Xfhv0E/view?usp=drivesdk'
-                    className='flex items-center gap-1.5 bg-red-600 text-white px-3 py-1.5 rounded-lg hover:bg-red-700 transition-all text-xs font-bold shadow-md active:scale-95'
-                >
-                    <FaDownload className='text-xs'/>
-                    INSTALL APP
-                </a>
-
-                {/* FEEDBACK BUTTON (New Purple Button) */}
+      
+             {/* FEEDBACK BUTTON (New Purple Button) */}
                 <a 
                     href='https://forms.gle/NmRBCiqYGCmhb9ck8'
                     target="_blank"
